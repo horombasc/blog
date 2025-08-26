@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ post.title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>{{ post.title }}</h1>
+    </header>
+
+    <main class="container">
+        <article>
+            <p>{{ post.content }}</p>
+            <small>Posted on {{ post.created_at }} | Category: <a href="{{ url_for('category', category_name=post.category) }}">{{ post.category }}</a></small>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Collin Horomba Official Blog. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+

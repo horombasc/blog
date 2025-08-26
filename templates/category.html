@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ category_name }} - Posts</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Posts in {{ category_name }}</h1>
+    </header>
+
+    <main class="container">
+        {% if posts %}
+            {% for post in posts %}
+            <article class="post">
+                <h2><a href="{{ url_for('post', id=post.id) }}">{{ post.title }}</a></h2>
+                <p>{{ post.content[:200] }}...</p>
+                <small>Posted on {{ post.created_at }}</small>
+            </article>
+            {% endfor %}
+        {% else %}
+            <p>No posts found in this category.</p>
+        {% endif %}
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Collin Horomba Official Blog. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

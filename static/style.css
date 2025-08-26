@@ -1,0 +1,369 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    margin: 0.3rem 1rem;
+    padding: 10px 0;
+    text-align: center;
+} 
+
+nav {
+    background-color: whitesmoke;
+    margin: 0.3rem 1rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s;
+    font-size: larger;
+}
+
+nav ul li a:hover {
+    color: #4CAF50;
+}
+
+/* Main Container */
+
+
+
+/* about section */
+#about {
+    background-color: #f9f9f9;
+    padding: 1rem;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+#about h2 {
+    margin-bottom: 10px;
+    color: #4CAF50;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 0;
+    border-bottom: 2px solid #4CAF50;
+}
+
+#about p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #555;
+    text-align: center;
+    padding:10px;
+}
+
+/* Featured Post */
+.featured-post {
+    background-color: #f0f8ff;
+    padding: 15px;
+    margin: 20px;
+    border-left: 5px solid #4CAF50;
+}
+
+.featured-post h2 {
+    margin-bottom: 10px;
+    color: #333; 
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 0;
+    border-bottom: 2px solid #4CAF50;
+}
+
+.featured-post h3 {
+    margin-bottom: 5px;
+    color: #4CAF50;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.featured-post p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #555;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Content Wrapper */
+.content-wrapper {
+    display: block;
+    gap: 20px;
+    background-color: #f9f9f9;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Latest Posts */
+.latest-posts {
+    margin-bottom: 20px;
+    background-color: #f0f8ff;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.latest-posts h2 {
+    margin-bottom: 10px;
+    color: #333; 
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 0;
+    border-bottom: 2px solid #4CAF50;
+}
+
+.latest-posts article {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid black;
+}
+
+.latest-posts article h3 {
+    margin-bottom: 5px;
+    color: #4CAF50;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.latest-posts article p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #555;
+    text-align: center;
+    padding: 10px;
+}
+
+.latest-posts small {
+    display: block;
+    margin-top: 5px;
+    color: #999;
+    font-size: 0.9em;
+    text-align: center;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #f0f8ff;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.sidebar .categories {
+    background-color: #ddd;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.sidebar .categories h2 {
+    margin-bottom: 10px;
+    color: #333; 
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 0;
+    border-bottom: 2px solid #4CAF50;
+}
+
+.sidebar .categories ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar .categories ul li {
+    margin-bottom: 8px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #555;
+    cursor: pointer;
+    transition: color 0.3s;
+    &:hover { color: #4CAF50; }
+}
+
+.sidebar .popular-posts  {
+    background-color: #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.sidebar .popular-posts h2 {
+    margin-bottom: 10px;
+    color: #333; 
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 0;
+    border-bottom: 2px solid #4CAF50;
+}
+
+.sidebar .popular-posts ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+    line-height: 1.6;
+}
+
+
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px 0;
+    background-color: #4CAF50;
+    color: white;
+}
+footer p {
+    font-size: 0.9em;
+}
+
+/* Create Post Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 0 auto;
+}
+
+form label {
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+form input[type="text"],
+form textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+    width: 100%;
+    resize: vertical;
+}
+
+form textarea {
+    min-height: 120px;
+}
+
+form button {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+
+/* Sidebar Post Thumbnails */
+.sidebar-thumb {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+/* Make the list items flex so image and title align */
+.popular-posts ul li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+/* Optional hover effect for link */
+.popular-posts ul li a:hover {
+    color: #4CAF50;
+}
+
+/* Read More Button */
+
+.button-wrapper {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.read-more-btn {
+    text-align: center;
+    display: inline-block;
+    margin-top: 8px;
+    padding: 6px 12px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.read-more-btn:hover {
+    background-color: #45a049;
+}
+
+
+
+/* Make form responsive */
+@media (min-width: 768px) {
+    form {
+        max-width: 600px;
+    }
+}
+
+
+/* Desktop and larger screens */
+@media (min-width: 1024px) {
+       .content-wrapper {
+            display: flex;
+        }
+    
+        .latest-posts {
+            flex: 3;
+            margin-right: 20px;
+        }
+    
+        .sidebar {
+            flex: 1;
+            max-width: 300px;
+        }  
+}
+
+

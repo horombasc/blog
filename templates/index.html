@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Flask Blog</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Header + Navigation -->
+    <header>
+        <h1>Collin Horomba Official Blog</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('index') }}">Home</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About This Blog</h2>
+            <p>Welcome to Flask Blog! Here you will find posts about technology, coding tutorials, tips for developers, and much more. Our goal is to provide valuable content and make learning fun and easy.</p>
+        </section>
+
+        <!-- Featured Post -->
+        {% if posts %}
+        <section class="featured-post">
+            <h2>Featured Post</h2>
+            <article class="post">
+                <h3><a href="{{ url_for('post', id=posts[0].id) }}">{{ posts[0].title }}</a></h3>
+                <p>{{ posts[0].content[:200] }}...</p>
+                <small>Category: <a href="{{ url_for('category', category_name=posts[0].category) }}">{{ posts[0].category }}</a></small>
+            </article>
+        </section>
+        {% endif %}
+
+        <div class="content-wrapper">
+            <!-- Latest Posts -->
+            <section class="latest-posts">
+                <h2>Latest Posts</h2>
+                {% for post in posts[1:] %}
+                <article class="post">
+                    <h3><a href="{{ url_for('post', id=post.id) }}">{{ post.title }}</a></h3>
+                    <p>{{ post.content[:150] }}...</p>
+                    <small>Posted on {{ post.created_at }} | Category: <a href="{{ url_for('category', category_name=post.category) }}">{{ post.category }}</a></small>
+                </article>
+                {% else %}
+                <p>No additional posts yet.</p>
+                {% endfor %}
+            </section>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <section class="categories">
+                    <h2>Categories</h2>
+                    <ul>
+                        {% for category in categories %}
+                        <li><a href="{{ url_for('category', category_name=category) }}">{{ category }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </section>
+
+                <section class="popular-posts">
+                    <h2>Popular Posts</h2>
+                    <ul>
+                        {% for post in posts[:5] %}
+                        <li><a href="{{ url_for('post', id=post.id) }}">{{ post.title[:30] }}{% if post.title|length > 30 %}...{% endif %}</a></li>
+                        {% endfor %}
+                    </ul>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Collin Horomba Official Blog. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
